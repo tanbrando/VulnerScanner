@@ -1,0 +1,47 @@
+# Core Python
+python-dotenv==1.0.0
+
+# Network Discovery & Scanning
+scapy==2.5.0
+netifaces==0.11.0
+
+# CVE & Vulnerability Database
+requests==2.31.0
+nvdlib==0.7.6
+
+# Database
+SQLAlchemy==2.0.23
+pymysql==1.1.0
+#mysqlclient==2.2.0
+
+# Data Processing
+pandas==2.1.4
+python-dateutil==2.8.2
+
+# CLI & UI
+rich==13.7.0
+click==8.1.7
+tabulate==0.9.0
+colorama==0.4.6
+
+# Logging & Monitoring
+loguru==0.7.2
+
+# Rate Limiting
+ratelimit==2.2.1
+
+# Testing (optional)
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Utilities
+tqdm==4.66.1
+validators==0.22.0
+ipaddress==1.0.23
+appdirs
+win32-setctime
+pluggy
+numpy
+iniconfig==2.3.0
+greenlet
+coverage
